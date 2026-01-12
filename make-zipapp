@@ -1,0 +1,8 @@
+#! /bin/bash
+
+# Not using zipapp.py because it bundles __pycache__ into a zip
+echo '#! /usr/bin/env python3' > example.pyz
+( cd example
+  zip -0 - example* *.py
+) | cat >> example.pyz
+chmod a+x example.pyz

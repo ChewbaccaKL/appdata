@@ -1,0 +1,12 @@
+# Example of toml file
+# to be read from zip
+
+a1=1
+a2=2
+
+[section_A]
+a3=3
+
+[section_B]
+a4=4
+
